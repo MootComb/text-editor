@@ -1,14 +1,12 @@
-/* ============================================
-   CSS Custom Properties (Design Tokens)
-   ============================================ */
+/* CSS Custom Properties (Design Tokens) */
 :root {
     --bg-primary: #121212;
     --bg-secondary: #1e1e1e;
     --bg-tertiary: #2d2d2d;
     --text-primary: #e0e0e0;
     --text-secondary: #a0a0a0;
-    --accent: #bb86fc;
-    --accent-hover: #9d5cff;
+    --accent: #4da6ff;
+    --accent-hover: #2b8cff;
     --border: #333333;
     --success: #4ddd87;
     --danger: #cf6679;
@@ -17,9 +15,7 @@
     --scrollbar-thumb-hover: var(--accent);
 }
 
-/* ============================================
-   Reset & Base Styles
-   ============================================ */
+/* Reset and base styles */
 * {
     margin: 0;
     padding: 0;
@@ -44,9 +40,7 @@ body {
     gap: 20px;
 }
 
-/* ============================================
-   Header
-   ============================================ */
+/* Header */
 .header {
     text-align: center;
     margin-bottom: 20px;
@@ -65,9 +59,7 @@ body {
     color: var(--text-secondary);
 }
 
-/* ============================================
-   Layout Components
-   ============================================ */
+/* Layout components */
 .editor-container {
     display: flex;
     flex-direction: column;
@@ -86,20 +78,13 @@ body {
     gap: 15px;
 }
 
-/* ============================================
-   Text Area Containers
-   ============================================ */
-.text-area-container {
-    position: relative;
-}
-
+/* Text area containers */
+.text-area-container,
 .result-area-container {
     position: relative;
 }
 
-/* ============================================
-   Text Area Headers
-   ============================================ */
+/* Text area headers */
 .text-area-header {
     position: absolute;
     top: 10px;
@@ -134,11 +119,7 @@ body {
     right: 20px;
 }
 
-/* ============================================
-   Unified Button Styles
-   ============================================ */
-
-/* Base button style */
+/* Unified button styles */
 .tool-btn,
 .format-btn,
 .text-area-btn,
@@ -157,14 +138,12 @@ body {
     font-weight: 500;
 }
 
-/* Active state */
 .tool-btn.active,
 .format-btn.active {
     background-color: var(--accent);
     color: white;
 }
 
-/* Hover state */
 .tool-btn:hover:not(.active),
 .format-btn:hover:not(.active),
 .text-area-btn:hover:not(.active),
@@ -173,11 +152,7 @@ body {
     transform: translateY(-2px);
 }
 
-/* ============================================
-   Specific Button Overrides
-   ============================================ */
-
-/* Text area action buttons */
+/* Specific button overrides */
 .text-area-btn {
     padding: 8px;
     font-size: 16px;
@@ -188,25 +163,20 @@ body {
     justify-content: center;
 }
 
-/* Apply button */
 .apply-btn {
     padding: 8px 12px;
     font-size: 14px;
 }
 
-/* Clear button */
 .clear-btn:hover:not(.active) {
     color: var(--danger);
 }
 
-/* Copy button */
 .copy-btn:hover:not(.active) {
     color: var(--success);
 }
 
-/* ============================================
-   Toolbar
-   ============================================ */
+/* Toolbar */
 .toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -222,9 +192,7 @@ body {
     position: relative;
 }
 
-/* ============================================
-   Format Section
-   ============================================ */
+/* Format section */
 .format-section {
     display: flex;
     flex-wrap: wrap;
@@ -235,9 +203,7 @@ body {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-/* ============================================
-   Add Section
-   ============================================ */
+/* Add section */
 .add-section {
     display: flex;
     gap: 15px;
@@ -268,26 +234,8 @@ body {
     outline: none;
 }
 
-/* ============================================
-   Textarea & Editable Area
-   ============================================ */
-.resizable-textarea {
-    background-color: var(--bg-secondary);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 15px;
-    color: var(--text-primary);
-    font-size: 16px;
-    min-height: 300px;
-    height: 300px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    white-space: pre-wrap;
-    overflow-y: auto;
-    width: 100%;
-    resize: none;
-    outline: none;
-}
-
+/* Textarea and editable area */
+.resizable-textarea,
 .editable-area {
     background-color: var(--bg-secondary);
     border: 1px solid var(--border);
@@ -305,9 +253,7 @@ body {
     outline: none;
 }
 
-/* ============================================
-   Dropdown Menu - Glassmorphism
-   ============================================ */
+/* Dropdown menu with glassmorphism */
 .dropdown-menu {
     position: absolute;
     top: calc(100% + 5px);
@@ -318,7 +264,7 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 14px;
     padding: 8px;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4),
                 0 0 0 1px rgba(255, 255, 255, 0.03);
     z-index: 100;
     display: none;
@@ -332,7 +278,6 @@ body {
     animation: dropdownAppear 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Dropdown items */
 .dropdown-item {
     padding: 9px 14px;
     border-radius: 10px;
@@ -362,7 +307,6 @@ body {
     transition: all 0.1s ease;
 }
 
-/* Dropdown divider */
 .dropdown-divider {
     height: 1px;
     background: linear-gradient(
@@ -375,9 +319,7 @@ body {
     margin: 4px 8px;
 }
 
-/* ============================================
-   Submenu - Glassmorphism
-   ============================================ */
+/* Submenu with glassmorphism */
 .submenu {
     position: absolute;
     left: calc(100% + 15px);
@@ -412,9 +354,7 @@ body {
     z-index: 102;
 }
 
-/* ============================================
-   Inline Code Display
-   ============================================ */
+/* Inline code display */
 .code-value,
 .code-attr,
 .code-tag {
@@ -425,9 +365,7 @@ body {
     font-size: 13px;
 }
 
-/* ============================================
-   Custom Scrollbar
-   ============================================ */
+/* Custom scrollbar */
 * {
     scrollbar-width: thin;
     scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-bg);
@@ -454,9 +392,7 @@ body {
     background: var(--scrollbar-thumb-hover);
 }
 
-/* ============================================
-   Animations
-   ============================================ */
+/* Animations */
 @keyframes dropdownAppear {
     from {
         opacity: 0;
@@ -483,51 +419,7 @@ body {
     }
 }
 
-/* ============================================
-   Responsive Design
-   ============================================ */
-@media (max-width: 768px) {
-    .toolbar,
-    .format-section {
-        flex-direction: column;
-    }
-    
-    .add-section {
-        flex-direction: column;
-    }
-    
-    .text-area-header {
-        position: relative;
-        top: 0;
-        right: 0;
-        margin-bottom: 10px;
-        justify-content: flex-end;
-    }
-    
-    .text-area-header.scroll-adjust {
-        right: 0;
-    }
-    
-    .resizable-textarea,
-    .editable-area {
-        min-height: 250px;
-        height: 250px;
-    }
-    
-    ::-webkit-scrollbar {
-        width: 6px;
-        height: 6px;
-    }
-    
-    ::-webkit-scrollbar-thumb {
-        border: 1px solid var(--scrollbar-bg);
-        border-radius: 3px;
-    }
-}
-
-/* ============================================
-   Text Statistics
-   ============================================ */
+/* Text statistics */
 .text-stats {
     display: flex;
     gap: 25px;
@@ -564,8 +456,45 @@ body {
     font-weight: 500;
 }
 
-/* Responsive adjustments */
+/* Responsive design */
 @media (max-width: 768px) {
+    .toolbar,
+    .format-section {
+        flex-direction: column;
+    }
+
+    .add-section {
+        flex-direction: column;
+    }
+
+    .text-area-header {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin-bottom: 10px;
+        justify-content: flex-end;
+    }
+
+    .text-area-header.scroll-adjust {
+        right: 0;
+    }
+
+    .resizable-textarea,
+    .editable-area {
+        min-height: 250px;
+        height: 250px;
+    }
+
+    ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        border: 1px solid var(--scrollbar-bg);
+        border-radius: 3px;
+    }
+
     .text-stats {
         margin-left: 0;
         padding-left: 0;
